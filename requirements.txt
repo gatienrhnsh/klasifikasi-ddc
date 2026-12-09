@@ -1,0 +1,15 @@
+numpy
+pandas
+openpyxl
+matplotlib
+seaborn
+scikit-learn
+nltk
+Sastrawi
+tensorflow
+torch
+transformers==4.46.3
+datasets==2.21.0
+accelerate==0.34.2
+evaluate==0.4.3
+jupyter
