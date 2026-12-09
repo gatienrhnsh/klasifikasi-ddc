@@ -1,0 +1,24 @@
+# Dataset (milik perpustakaan, tidak dipublikasikan)
+data/*
+!data/.gitkeep
+*.xlsx
+*.csv
+
+# Output training & model
+bert_results/
+*.h5
+*.keras
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Environment & OS
+.env
+.DS_Store
+Thumbs.db
